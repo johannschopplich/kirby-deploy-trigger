@@ -10,7 +10,7 @@ composer csfix         # lives in tools/phpcs/vendor/bin/, not vendor/bin/
 pnpm run test --run
 pnpm run test:types
 pnpm run lint
-pnpm run format        # src/panel/ and tests/panel/, checked in CI
+pnpm run format        # checked in CI
 pnpm run build         # after a change in src/panel/; index.js is committed
 ```
 
