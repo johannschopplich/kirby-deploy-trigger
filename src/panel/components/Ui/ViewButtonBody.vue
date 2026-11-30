@@ -5,11 +5,11 @@ defineProps({
     required: true,
   },
   isDeploying: Boolean,
-});
+})
 
 const emit = defineEmits<{
-  (event: "click"): void;
-}>();
+  (event: 'click'): void
+}>()
 </script>
 
 <template>
