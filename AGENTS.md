@@ -11,7 +11,7 @@ pnpm run test --run
 pnpm run test:types
 pnpm run lint
 pnpm run format        # checked in CI
-pnpm run build         # after a change in src/panel/; index.js is committed
+pnpm run build         # only the release commits index.js
 ```
 
 ## Conventions
